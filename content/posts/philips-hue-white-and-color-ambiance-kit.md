@@ -1,6 +1,6 @@
 ---
 title: "Guide d'achat : Philips Hue White and Color Ambiance Kit"
-date: 2026-12-16
+date: 2026-12-22
 draft: false
 description: "Guide d'achat SEO et orienté conversion pour Philips Hue White and Color Ambiance Kit."
 tags: [affiliation, amazon, guides]
