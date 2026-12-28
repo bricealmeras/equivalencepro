@@ -1,6 +1,6 @@
 ---
 title: "Guide d'achat : TP-Link Tapo C200 Caméra Wi-Fi"
-date: 2026-12-22
+date: 2026-12-28
 draft: false
 description: "Guide d'achat SEO et orienté conversion pour TP-Link Tapo C200 Caméra Wi-Fi."
 tags: [affiliation, amazon, guides]
