@@ -1,6 +1,6 @@
 ---
 title: "Guide d'achat : Moulinex Cookeo Connect"
-date: 2026-12-23
+date: 2026-12-29
 draft: false
 description: "Guide d'achat SEO et orienté conversion pour Moulinex Cookeo Connect."
 tags: [affiliation, amazon, guides]
