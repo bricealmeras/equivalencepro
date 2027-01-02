@@ -1,6 +1,6 @@
 ---
 title: "Guide d'achat : Éclairage moderne"
-date: 2026-12-27
+date: 2027-01-02
 draft: false
 description: "Guide d'achat SEO et orienté conversion pour Éclairage moderne."
 tags: [affiliation, amazon, guides]
